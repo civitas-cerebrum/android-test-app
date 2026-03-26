@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Progress" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Progress indicators" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Static Progress Bars" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+        <ProgressBar android:id="@+id/progress_bar_1" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="progress-bar-1" style="?android:attr/progressBarStyleHorizontal" android:max="100" android:progress="0" />
+        <ProgressBar android:id="@+id/progress_bar_2" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="progress-bar-2" style="?android:attr/progressBarStyleHorizontal" android:max="100" android:progress="25" />
+        <ProgressBar android:id="@+id/progress_bar_3" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="progress-bar-3" style="?android:attr/progressBarStyleHorizontal" android:max="100" android:progress="50" />
+        <ProgressBar android:id="@+id/progress_bar_4" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="progress-bar-4" style="?android:attr/progressBarStyleHorizontal" android:max="100" android:progress="75" />
+        <ProgressBar android:id="@+id/progress_bar_5" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="progress-bar-5" style="?android:attr/progressBarStyleHorizontal" android:max="100" android:progress="100"
+            android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Animated Progress" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <ProgressBar android:id="@+id/progress_animated" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="progress-animated" style="?android:attr/progressBarStyleHorizontal" android:max="100" android:progress="0" />
+        <TextView android:id="@+id/progress_animated_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="progress-animated-value" android:text="0%" android:layout_marginBottom="8dp" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/progress_start" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="progress-start" android:text="Start" android:layout_marginEnd="8dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/progress_reset" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="progress-reset" android:text="Reset"
+                style="@style/Widget.Material3.Button.OutlinedButton" />
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Indeterminate" android:textSize="16sp" android:textStyle="bold"
+            android:layout_marginTop="16dp" android:layout_marginBottom="8dp" />
+        <ProgressBar android:id="@+id/progress_indeterminate" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="progress-indeterminate" style="?android:attr/progressBarStyleHorizontal" android:indeterminate="true" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Circular Progress" android:textSize="16sp" android:textStyle="bold"
+            android:layout_marginTop="16dp" android:layout_marginBottom="8dp" />
+        <ProgressBar android:id="@+id/progress_circular" android:layout_width="80dp" android:layout_height="80dp"
+            android:contentDescription="progress-circular" />
+        <TextView android:id="@+id/progress_circular_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="progress-circular-value" android:text="0%" />
+
+    </LinearLayout>
+</ScrollView>

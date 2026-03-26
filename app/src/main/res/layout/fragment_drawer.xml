@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Drawer" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Slide-in drawer panel" android:layout_marginBottom="16dp" />
+
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="8dp">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/drawer_open_left" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="drawer-open-left" android:text="Open Left Drawer" android:layout_marginEnd="8dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/drawer_open_right" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="drawer-open-right" android:text="Open Right Drawer" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/drawer_status" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="drawer-status" android:text="closed" />
+    </LinearLayout>
+
+    <View android:id="@+id/drawer_overlay" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:contentDescription="drawer-overlay" android:background="#80000000" android:visibility="gone" />
+
+    <LinearLayout android:id="@+id/drawer_panel" android:layout_width="280dp" android:layout_height="match_parent"
+        android:contentDescription="drawer-panel" android:orientation="vertical" android:padding="16dp"
+        android:background="?android:attr/windowBackground" android:visibility="gone" android:elevation="8dp">
+
+        <TextView android:id="@+id/drawer_heading" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Left Drawer" android:textSize="20sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <TextView android:id="@+id/drawer_body" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="This is the drawer content." android:layout_marginBottom="16dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/drawer_close" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="drawer-close" android:text="Close"
+            style="@style/Widget.Material3.Button.OutlinedButton" />
+    </LinearLayout>
+</FrameLayout>

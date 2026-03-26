@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Draggable" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Freely reposition elements by dragging them around the canvas" android:layout_marginBottom="8dp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp">
+        <requestFocus />
+    </TextView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="12dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Dragging: " android:textSize="14sp" />
+        <TextView android:id="@+id/draggable_status" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="draggable-status" android:text="none" android:textSize="14sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <FrameLayout android:id="@+id/draggable_canvas" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:contentDescription="draggable-canvas"
+        android:background="@android:color/darker_gray" android:clipChildren="false" />
+</LinearLayout>

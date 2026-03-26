@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Table" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Sortable, filterable, paginated data table" android:layout_marginBottom="12dp" />
+
+    <EditText android:id="@+id/table_search" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:contentDescription="table-search" android:hint="Search..." android:inputType="text"
+        android:layout_marginBottom="8dp" />
+
+    <TextView android:id="@+id/table_selected_count" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:contentDescription="table-selected-count" android:text="0 rows selected" android:layout_marginBottom="8dp" />
+
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:id="@+id/table_container" android:layout_width="wrap_content" android:layout_height="match_parent"
+            android:contentDescription="table" android:orientation="vertical" />
+    </HorizontalScrollView>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="end" android:layout_marginTop="8dp">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/table_prev" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="table-prev" android:text="Prev"
+            style="@style/Widget.Material3.Button.OutlinedButton" android:layout_marginEnd="8dp" />
+        <TextView android:id="@+id/table_page_info" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="table-page-info" android:text="Page 1 of 4" android:gravity="center"
+            android:layout_marginEnd="8dp" android:layout_gravity="center_vertical" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/table_next" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="table-next" android:text="Next"
+            style="@style/Widget.Material3.Button.OutlinedButton" />
+    </LinearLayout>
+</LinearLayout>

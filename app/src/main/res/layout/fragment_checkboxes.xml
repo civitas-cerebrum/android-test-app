@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Checkboxes &amp; Toggles" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Checkbox and toggle switch states" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Checkboxes" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+        <CheckBox android:id="@+id/checkbox_unchecked" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="checkbox-unchecked" android:text="Unchecked (default)" />
+
+        <CheckBox android:id="@+id/checkbox_checked" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="checkbox-checked" android:text="Checked (default)" android:checked="true" />
+
+        <CheckBox android:id="@+id/checkbox_indeterminate" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="checkbox-indeterminate" android:text="Indeterminate" />
+
+        <CheckBox android:id="@+id/checkbox_disabled" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="checkbox-disabled" android:text="Disabled unchecked" android:enabled="false" />
+
+        <CheckBox android:id="@+id/checkbox_disabled_checked" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="checkbox-disabled-checked" android:text="Disabled checked" android:enabled="false" android:checked="true" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Toggle Switches" android:textSize="16sp" android:textStyle="bold"
+            android:layout_marginTop="16dp" android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/toggle_off" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="toggle-off" android:text="Toggle (off)" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/toggle_on" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="toggle-on" android:text="Toggle (on by default)" android:checked="true" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/toggle_disabled" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="toggle-disabled" android:text="Toggle disabled" android:enabled="false" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="State Summary" android:textSize="16sp" android:textStyle="bold"
+            android:layout_marginTop="16dp" android:layout_marginBottom="8dp" />
+
+        <TextView android:id="@+id/checkbox_state_summary" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="checkbox-state-summary" android:padding="12dp" />
+
+    </LinearLayout>
+</ScrollView>

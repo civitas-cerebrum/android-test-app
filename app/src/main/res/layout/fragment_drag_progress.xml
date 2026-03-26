@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Drag Progress" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Drag to set progress" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Interactive Bar" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+        <TextView android:id="@+id/drag_progress_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="drag-progress-value" android:text="30" android:textSize="28sp" android:textStyle="bold" />
+
+        <SeekBar android:id="@+id/drag_progress_track" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="drag-progress-track" android:max="100" android:progress="30" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="8dp">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/drag_progress_reset" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="drag-progress-reset" android:text="Reset"
+                style="@style/Widget.Material3.Button.OutlinedButton" android:layout_marginEnd="8dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/drag_progress_set_half" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="drag-progress-set-half" android:text="50%"
+                style="@style/Widget.Material3.Button.OutlinedButton" android:layout_marginEnd="8dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/drag_progress_set_full" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="drag-progress-set-full" android:text="100%" />
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Animated Bar" android:textSize="16sp" android:textStyle="bold"
+            android:layout_marginTop="24dp" android:layout_marginBottom="8dp" />
+
+        <TextView android:id="@+id/drag_progress_animated_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="drag-progress-animated-value" android:text="0" android:textSize="28sp" android:textStyle="bold" />
+
+        <ProgressBar android:id="@+id/drag_progress_animated_track" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="drag-progress-animated-track" style="?android:attr/progressBarStyleHorizontal"
+            android:max="100" android:progress="0" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/drag_progress_animate_btn" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="drag-progress-animate-btn" android:text="Animate" android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</ScrollView>

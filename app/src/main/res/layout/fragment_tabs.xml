@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Tabs" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Tab navigation with content panels" android:layout_marginBottom="16dp" />
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabs_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="tabs-container" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <TextView android:id="@+id/tab_panel_1" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="tab-panel-1" android:padding="16dp"
+            android:text="Overview\n\nThis tabs component demonstrates a common navigation pattern." />
+
+        <TextView android:id="@+id/tab_panel_2" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="tab-panel-2" android:padding="16dp" android:visibility="gone"
+            android:text="Details\n\nComponent: Tabs\nCategory: Widgets\nTab count: 4\nDefault active: 1" />
+
+        <TextView android:id="@+id/tab_panel_3" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="tab-panel-3" android:padding="16dp" android:visibility="gone"
+            android:text="Code\n\n// Click a tab\nawait page.click('[data-testid=\"tab-2\"]')" />
+
+        <TextView android:id="@+id/tab_panel_4" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="tab-panel-4" android:padding="16dp" android:visibility="gone"
+            android:text="Settings\n\nToggle options would go here." />
+    </FrameLayout>
+</LinearLayout>

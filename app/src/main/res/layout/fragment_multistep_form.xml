@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Multi-step Form"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Three-step wizard with per-step validation"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Step indicators -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/multistep_step_1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:contentDescription="multistep-step-1"
+                android:text="1 Personal"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:padding="8dp" />
+
+            <TextView
+                android:id="@+id/multistep_step_2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:contentDescription="multistep-step-2"
+                android:text="2 Contact"
+                android:gravity="center"
+                android:padding="8dp" />
+
+            <TextView
+                android:id="@+id/multistep_step_3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:contentDescription="multistep-step-3"
+                android:text="3 Message"
+                android:gravity="center"
+                android:padding="8dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/multistep_current_step"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="multistep-current-step"
+            android:text="Step 1 of 3"
+            android:textSize="12sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Step 1: Personal -->
+        <LinearLayout
+            android:id="@+id/multistep_step1_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="First Name"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/multistep_first_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="multistep-first-name"
+                android:inputType="textPersonName"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/multistep_first_name_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="multistep-first-name-error"
+                android:textColor="#F44336"
+                android:textSize="12sp"
+                android:visibility="gone"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Last Name"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/multistep_last_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="multistep-last-name"
+                android:inputType="textPersonName"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/multistep_last_name_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="multistep-last-name-error"
+                android:textColor="#F44336"
+                android:textSize="12sp"
+                android:visibility="gone"
+                android:layout_marginBottom="8dp" />
+
+        </LinearLayout>
+
+        <!-- Step 2: Contact -->
+        <LinearLayout
+            android:id="@+id/multistep_step2_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Email"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/multistep_email"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="multistep-email"
+                android:inputType="textEmailAddress"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/multistep_email_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="multistep-email-error"
+                android:textColor="#F44336"
+                android:textSize="12sp"
+                android:visibility="gone"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Phone (optional)"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/multistep_phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="multistep-phone"
+                android:inputType="phone"
+                android:layout_marginBottom="8dp" />
+
+        </LinearLayout>
+
+        <!-- Step 3: Message -->
+        <LinearLayout
+            android:id="@+id/multistep_step3_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Message"
+                android:textSize="14sp"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/multistep_message"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="multistep-message"
+                android:inputType="textMultiLine"
+                android:minLines="4"
+                android:gravity="top"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/multistep_message_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="multistep-message-error"
+                android:textColor="#F44336"
+                android:textSize="12sp"
+                android:visibility="gone"
+                android:layout_marginBottom="8dp" />
+
+        </LinearLayout>
+
+        <!-- Navigation buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/multistep_back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="multistep-back"
+                android:text="Back"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:visibility="gone"
+                android:layout_marginEnd="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/multistep_next"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="multistep-next"
+                android:text="Next" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/multistep_submit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="multistep-submit"
+                android:text="Submit"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+        <!-- Result -->
+        <LinearLayout
+            android:id="@+id/multistep_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="multistep-result"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:padding="16dp"
+            android:background="#F0F0F0">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Submitted!"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#4CAF50"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/multistep_result_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

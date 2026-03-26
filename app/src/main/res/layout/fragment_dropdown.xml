@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Dropdown" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Native and custom dropdown variants" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Single Select" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <Spinner android:id="@+id/dropdown_single" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="dropdown-single" android:layout_marginBottom="8dp" />
+        <TextView android:id="@+id/dropdown_single_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="dropdown-single-value" android:text="Selected: none" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Custom Dropdown" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/dropdown_custom" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="dropdown-custom" android:text="Select a fruit"
+            style="@style/Widget.Material3.Button.OutlinedButton" />
+        <TextView android:id="@+id/dropdown_custom_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="dropdown-custom-value" android:text="Selected: none" />
+
+    </LinearLayout>
+</ScrollView>

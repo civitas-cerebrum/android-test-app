@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Tooltip &amp; Popover" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Tooltips and click-triggered popovers" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Tooltips" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tooltip_trigger_1" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="tooltip-trigger-1" android:text="Hover me" android:layout_marginBottom="8dp" />
+
+        <TextView android:id="@+id/tooltip_content_1" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="tooltip-content-1" android:text="This is tooltip one"
+            android:visibility="gone" android:padding="8dp" android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tooltip_trigger_2" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="tooltip-trigger-2" android:text="Hover me too" android:layout_marginBottom="8dp" />
+
+        <TextView android:id="@+id/tooltip_content_2" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="tooltip-content-2" android:text="This is tooltip two"
+            android:visibility="gone" android:padding="8dp" android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tooltip_trigger_3" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="tooltip-trigger-3" android:text="And me" android:layout_marginBottom="16dp" />
+
+        <TextView android:id="@+id/tooltip_content_3" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="tooltip-content-3" android:text="This is tooltip three"
+            android:visibility="gone" android:padding="8dp" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Popovers" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/popover_trigger_1" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="popover-trigger-1" android:text="Open Popover 1"
+            style="@style/Widget.Material3.Button.OutlinedButton" android:layout_marginBottom="8dp" />
+
+        <TextView android:id="@+id/popover_content_1" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="popover-content-1" android:visibility="gone" android:padding="12dp"
+            android:text="Popover One\nThis popover provides additional context." android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/popover_trigger_2" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="popover-trigger-2" android:text="Open Popover 2"
+            style="@style/Widget.Material3.Button.OutlinedButton" android:layout_marginBottom="8dp" />
+
+        <TextView android:id="@+id/popover_content_2" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="popover-content-2" android:visibility="gone" android:padding="12dp"
+            android:text="Popover Two\nThis is the second popover." />
+
+    </LinearLayout>
+</ScrollView>

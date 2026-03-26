@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Product Carousel" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Product showcase with real images for visual testing" android:layout_marginBottom="16dp" />
+
+        <!-- Featured product carousel -->
+        <FrameLayout android:layout_width="match_parent" android:layout_height="260dp"
+            android:contentDescription="product-carousel" android:layout_marginBottom="8dp">
+
+            <FrameLayout android:id="@+id/product_carousel_track" android:layout_width="match_parent" android:layout_height="match_parent" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/product_carousel_prev" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="product-carousel-prev" android:text="\u2039"
+                android:layout_gravity="start|center_vertical" style="@style/Widget.Material3.Button.TextButton"
+                android:textColor="#FFFFFF" android:textSize="24sp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/product_carousel_next" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="product-carousel-next" android:text="\u203A"
+                android:layout_gravity="end|center_vertical" style="@style/Widget.Material3.Button.TextButton"
+                android:textColor="#FFFFFF" android:textSize="24sp" />
+        </FrameLayout>
+
+        <!-- Dots -->
+        <LinearLayout android:id="@+id/product_dots" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center" android:layout_marginBottom="4dp" />
+
+        <TextView android:id="@+id/product_carousel_indicator" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="product-carousel-indicator" android:text="1 / 6" android:gravity="center"
+            android:textSize="12sp" android:layout_marginBottom="16dp" />
+
+        <!-- Product grid -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="All Products" android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/product_grid" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="product-grid" android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+</ScrollView>

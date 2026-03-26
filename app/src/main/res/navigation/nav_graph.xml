@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.civitas.testapp.navigation.HomeFragment"
+        android:label="Test App">
+        <action
+            android:id="@+id/action_home_to_category_list"
+            app:destination="@id/categoryListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/categoryListFragment"
+        android:name="com.civitas.testapp.navigation.CategoryListFragment"
+        android:label="{category}">
+        <argument
+            android:name="category"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Elements -->
+    <fragment
+        android:id="@+id/buttonsFragment"
+        android:name="com.civitas.testapp.screens.elements.ButtonsFragment"
+        android:label="Buttons" />
+    <fragment
+        android:id="@+id/radioButtonsFragment"
+        android:name="com.civitas.testapp.screens.elements.RadioButtonsFragment"
+        android:label="Radio Buttons" />
+    <fragment
+        android:id="@+id/textInputsFragment"
+        android:name="com.civitas.testapp.screens.elements.TextInputsFragment"
+        android:label="Text Inputs" />
+    <fragment
+        android:id="@+id/checkboxesFragment"
+        android:name="com.civitas.testapp.screens.elements.CheckboxesFragment"
+        android:label="Checkboxes &amp; Toggles" />
+    <fragment
+        android:id="@+id/slidersFragment"
+        android:name="com.civitas.testapp.screens.elements.SlidersFragment"
+        android:label="Sliders" />
+    <fragment
+        android:id="@+id/sliderIndicatorFragment"
+        android:name="com.civitas.testapp.screens.elements.SliderIndicatorFragment"
+        android:label="Slider Indicator" />
+    <fragment
+        android:id="@+id/dragProgressFragment"
+        android:name="com.civitas.testapp.screens.elements.DragProgressFragment"
+        android:label="Drag Progress" />
+
+    <!-- Forms -->
+    <fragment
+        android:id="@+id/submissionFormFragment"
+        android:name="com.civitas.testapp.screens.forms.SubmissionFormFragment"
+        android:label="Submission Form" />
+    <fragment
+        android:id="@+id/dropdownFragment"
+        android:name="com.civitas.testapp.screens.forms.DropdownFragment"
+        android:label="Dropdown" />
+    <fragment
+        android:id="@+id/fileUploadFragment"
+        android:name="com.civitas.testapp.screens.forms.FileUploadFragment"
+        android:label="File Upload" />
+    <fragment
+        android:id="@+id/autocompleteFragment"
+        android:name="com.civitas.testapp.screens.forms.AutocompleteFragment"
+        android:label="Autocomplete" />
+    <fragment
+        android:id="@+id/otpInputFragment"
+        android:name="com.civitas.testapp.screens.forms.OtpInputFragment"
+        android:label="OTP Input" />
+
+    <!-- Alerts & Dialogs -->
+    <fragment
+        android:id="@+id/alertsFragment"
+        android:name="com.civitas.testapp.screens.alertsdialogs.AlertsFragment"
+        android:label="Alerts" />
+    <fragment
+        android:id="@+id/modalFragment"
+        android:name="com.civitas.testapp.screens.alertsdialogs.ModalFragment"
+        android:label="Modal" />
+    <fragment
+        android:id="@+id/toastFragment"
+        android:name="com.civitas.testapp.screens.alertsdialogs.ToastFragment"
+        android:label="Toast" />
+    <fragment
+        android:id="@+id/tooltipFragment"
+        android:name="com.civitas.testapp.screens.alertsdialogs.TooltipFragment"
+        android:label="Tooltip &amp; Popover" />
+    <fragment
+        android:id="@+id/drawerFragment"
+        android:name="com.civitas.testapp.screens.alertsdialogs.DrawerFragment"
+        android:label="Drawer" />
+
+    <!-- Widgets -->
+    <fragment
+        android:id="@+id/tabsFragment"
+        android:name="com.civitas.testapp.screens.widgets.TabsFragment"
+        android:label="Tabs" />
+    <fragment
+        android:id="@+id/accordionFragment"
+        android:name="com.civitas.testapp.screens.widgets.AccordionFragment"
+        android:label="Accordion" />
+    <fragment
+        android:id="@+id/progressFragment"
+        android:name="com.civitas.testapp.screens.widgets.ProgressFragment"
+        android:label="Progress" />
+    <fragment
+        android:id="@+id/tableFragment"
+        android:name="com.civitas.testapp.screens.widgets.TableFragment"
+        android:label="Table" />
+
+    <!-- Interactions -->
+    <fragment
+        android:id="@+id/sortableFragment"
+        android:name="com.civitas.testapp.screens.interactions.SortableFragment"
+        android:label="Sortable" />
+    <fragment
+        android:id="@+id/draggableFragment"
+        android:name="com.civitas.testapp.screens.interactions.DraggableFragment"
+        android:label="Draggable" />
+    <fragment
+        android:id="@+id/droppableFragment"
+        android:name="com.civitas.testapp.screens.interactions.DroppableFragment"
+        android:label="Droppable" />
+    <fragment
+        android:id="@+id/tallPageFragment"
+        android:name="com.civitas.testapp.screens.interactions.TallPageFragment"
+        android:label="Tall Page" />
+    <fragment
+        android:id="@+id/loadingStatesFragment"
+        android:name="com.civitas.testapp.screens.interactions.LoadingStatesFragment"
+        android:label="Loading States" />
+    <fragment
+        android:id="@+id/dynamicFormFragment"
+        android:name="com.civitas.testapp.screens.interactions.DynamicFormFragment"
+        android:label="Dynamic Form" />
+
+    <!-- Media -->
+    <fragment
+        android:id="@+id/galleryFragment"
+        android:name="com.civitas.testapp.screens.media.GalleryFragment"
+        android:label="Image Gallery" />
+    <fragment
+        android:id="@+id/carouselFragment"
+        android:name="com.civitas.testapp.screens.media.CarouselFragment"
+        android:label="Carousel" />
+    <fragment
+        android:id="@+id/productCarouselFragment"
+        android:name="com.civitas.testapp.screens.media.ProductCarouselFragment"
+        android:label="Product Carousel" />
+
+    <!-- Auth & State -->
+    <fragment
+        android:id="@+id/loginFormFragment"
+        android:name="com.civitas.testapp.screens.authstate.LoginFormFragment"
+        android:label="Login Form" />
+    <fragment
+        android:id="@+id/counterFragment"
+        android:name="com.civitas.testapp.screens.authstate.CounterFragment"
+        android:label="Counter" />
+
+    <!-- Edge Cases -->
+    <fragment
+        android:id="@+id/longListFragment"
+        android:name="com.civitas.testapp.screens.edgecases.LongListFragment"
+        android:label="Long List" />
+    <fragment
+        android:id="@+id/multistepFormFragment"
+        android:name="com.civitas.testapp.screens.edgecases.MultistepFormFragment"
+        android:label="Multi-step Form" />
+    <fragment
+        android:id="@+id/stateViewerFragment"
+        android:name="com.civitas.testapp.screens.edgecases.StateViewerFragment"
+        android:label="State Viewer" />
+
+</navigation>

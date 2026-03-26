@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Sliders" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Range sliders" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Basic Slider" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <SeekBar android:id="@+id/slider_basic" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="slider-basic" android:max="100" android:progress="50" />
+        <TextView android:id="@+id/slider_basic_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="slider-basic-value" android:text="50" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Steps (step=10)" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <SeekBar android:id="@+id/slider_steps" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="slider-steps" android:max="10" android:progress="3" />
+        <TextView android:id="@+id/slider_steps_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="slider-steps-value" android:text="30" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Disabled" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <SeekBar android:id="@+id/slider_disabled" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="slider-disabled" android:max="100" android:progress="40" android:enabled="false" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="40" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Dual-Handle Range" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Min" />
+        <SeekBar android:id="@+id/slider_range_min" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="slider-range-min" android:max="100" android:progress="20" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Max" />
+        <SeekBar android:id="@+id/slider_range_max" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="slider-range-max" android:max="100" android:progress="70" />
+        <TextView android:id="@+id/slider_range_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="slider-range-value" android:text="20 - 70" />
+
+    </LinearLayout>
+</ScrollView>

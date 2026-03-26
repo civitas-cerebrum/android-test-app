@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Carousel" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Auto-playing slideshow with navigation controls" android:layout_marginBottom="16dp" />
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="200dp"
+        android:layout_marginBottom="8dp">
+
+        <FrameLayout android:id="@+id/carousel_track" android:layout_width="match_parent" android:layout_height="match_parent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/carousel_prev" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="carousel-prev" android:text="\u2039"
+            android:layout_gravity="start|center_vertical" style="@style/Widget.Material3.Button.TextButton"
+            android:textColor="#FFFFFF" android:textSize="24sp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/carousel_next" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="carousel-next" android:text="\u203A"
+            android:layout_gravity="end|center_vertical" style="@style/Widget.Material3.Button.TextButton"
+            android:textColor="#FFFFFF" android:textSize="24sp" />
+    </FrameLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+        <LinearLayout android:id="@+id/carousel_dots" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="horizontal" android:gravity="center" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/carousel_autoplay" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="carousel-autoplay" android:text="Pause"
+            style="@style/Widget.Material3.Button.OutlinedButton" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/carousel_indicator" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:contentDescription="carousel-indicator" android:text="Slide 1 of 5" android:gravity="center" android:textSize="12sp" />
+</LinearLayout>

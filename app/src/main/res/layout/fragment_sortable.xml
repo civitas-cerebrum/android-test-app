@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Sortable" android:textSize="24sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Drag items between the two lists" android:layout_marginBottom="16dp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal">
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:padding="8dp"
+            android:background="@android:color/darker_gray">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="First List" android:textStyle="bold" />
+                <TextView android:id="@+id/sortable_count_1" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:contentDescription="sortable-count-1" android:text="3 items" android:textSize="12sp" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/sortable_list_1" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:contentDescription="sortable-list-1" android:orientation="vertical" android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <View android:layout_width="8dp" android:layout_height="match_parent" />
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:padding="8dp"
+            android:background="@android:color/darker_gray">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Second List" android:textStyle="bold" />
+                <TextView android:id="@+id/sortable_count_2" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:contentDescription="sortable-count-2" android:text="2 items" android:textSize="12sp" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/sortable_list_2" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:contentDescription="sortable-list-2" android:orientation="vertical" android:layout_marginTop="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

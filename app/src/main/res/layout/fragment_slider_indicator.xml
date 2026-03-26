@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Slider Indicator" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Range slider with value display" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Basic Value Indicator" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <TextView android:id="@+id/slider_indicator_bubble" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="slider-indicator-bubble" android:text="50" android:textStyle="bold" />
+        <SeekBar android:id="@+id/slider_indicator" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="slider-indicator" android:max="100" android:progress="50" />
+        <TextView android:id="@+id/slider_indicator_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="slider-indicator-value" android:text="50" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Temperature Picker" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <TextView android:id="@+id/slider_temp_bubble" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="slider-temp-bubble" android:text="20\u00B0" android:textStyle="bold" />
+        <SeekBar android:id="@+id/slider_temp" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="slider-temp" android:max="40" android:progress="20" />
+        <TextView android:id="@+id/slider_temp_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="slider-temp-value" android:text="20" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Volume Control" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <TextView android:id="@+id/slider_volume_bubble" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="slider-volume-bubble" android:text="60" android:textStyle="bold" />
+        <SeekBar android:id="@+id/slider_volume" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="slider-volume" android:max="20" android:progress="12" />
+        <TextView android:id="@+id/slider_volume_value" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="slider-volume-value" android:text="60" />
+
+    </LinearLayout>
+</ScrollView>

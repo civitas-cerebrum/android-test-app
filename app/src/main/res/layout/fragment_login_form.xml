@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Login Form" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Form with client-side validation and simulated authentication" android:layout_marginBottom="16dp" />
+
+        <!-- Success message -->
+        <TextView android:id="@+id/login_success" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:contentDescription="login-success" android:visibility="gone"
+            android:textColor="#4CAF50" android:textStyle="bold" android:textSize="16sp" android:gravity="center"
+            android:padding="16dp" />
+
+        <!-- Login form -->
+        <LinearLayout android:id="@+id/login_form_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp" android:hint="Username">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/login_username" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:contentDescription="login-username" android:inputType="text" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <TextView android:id="@+id/login_username_error" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="login-username-error" android:textColor="#F44336" android:textSize="12sp"
+                android:visibility="gone" android:layout_marginBottom="8dp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/login_password_layout" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="4dp" android:hint="Password"
+                app:endIconMode="password_toggle">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/login_password" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:contentDescription="login-password" android:inputType="textPassword" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <TextView android:id="@+id/login_password_error" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="login-password-error" android:textColor="#F44336" android:textSize="12sp"
+                android:visibility="gone" android:layout_marginBottom="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/login_show_password" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="login-show-password" android:text="Show"
+                style="@style/Widget.Material3.Button.TextButton" android:layout_marginBottom="8dp" />
+
+            <TextView android:id="@+id/login_error" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:contentDescription="login-error" android:textColor="#F44336" android:gravity="center"
+                android:visibility="gone" android:layout_marginBottom="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/login_submit" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:contentDescription="login-submit" android:text="Sign In" />
+
+            <TextView android:id="@+id/login_loading" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:contentDescription="login-loading" android:text="Signing in..."
+                android:gravity="center" android:visibility="gone" android:layout_marginTop="8dp" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Hint: admin / password123" android:gravity="center"
+                android:textSize="12sp" android:layout_marginTop="12dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

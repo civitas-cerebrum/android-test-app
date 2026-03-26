@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="State Viewer"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Toggle between empty, loading, error, and populated UI states"
+            android:layout_marginBottom="16dp" />
+
+        <!-- State buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/state_btn_empty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="state-btn-empty"
+                android:text="Empty"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_marginEnd="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/state_btn_loading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="state-btn-loading"
+                android:text="Loading"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_marginEnd="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/state_btn_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="state-btn-error"
+                android:text="Error"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_marginEnd="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/state_btn_populated"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="state-btn-populated"
+                android:text="Populated"
+                style="@style/Widget.Material3.Button.OutlinedButton" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/state_current"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="state-current"
+            android:text="empty"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- State card container -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="180dp">
+
+            <!-- Empty view -->
+            <LinearLayout
+                android:id="@+id/state_empty_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="state-empty-view"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="32dp"
+                android:minHeight="180dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="○"
+                    android:textSize="32sp"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No data available. Try loading some content."
+                    android:gravity="center" />
+
+            </LinearLayout>
+
+            <!-- Loading view -->
+            <LinearLayout
+                android:id="@+id/state_loading_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="state-loading-view"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="32dp"
+                android:minHeight="180dp"
+                android:visibility="gone">
+
+                <ProgressBar
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Loading content..."
+                    android:gravity="center" />
+
+            </LinearLayout>
+
+            <!-- Error view -->
+            <LinearLayout
+                android:id="@+id/state_error_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="state-error-view"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="32dp"
+                android:minHeight="180dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="✕"
+                    android:textSize="32sp"
+                    android:textColor="#F44336"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Something went wrong. Please try again."
+                    android:gravity="center"
+                    android:layout_marginBottom="12dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/state_retry"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="state-retry"
+                    android:text="Retry"
+                    android:backgroundTint="#F44336" />
+
+            </LinearLayout>
+
+            <!-- Populated view -->
+            <LinearLayout
+                android:id="@+id/state_populated_view"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="state-populated-view"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:visibility="gone">
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Counter"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Counter with step size and history"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/counter_value"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="counter-value"
+            android:text="0"
+            android:textSize="48sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/counter_decrement"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="counter-decrement"
+                android:text="− Step"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_marginEnd="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/counter_increment"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="counter-increment"
+                android:text="+ Step"
+                android:layout_marginEnd="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/counter_reset"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="counter-reset"
+                android:text="Reset"
+                android:backgroundTint="#F44336" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Step size:"
+                android:layout_marginEnd="8dp" />
+
+            <EditText
+                android:id="@+id/counter_step_input"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:contentDescription="counter-step-input"
+                android:inputType="number"
+                android:text="1"
+                android:gravity="center" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Last operations:"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:id="@+id/counter_history"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="counter-history"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/counter_history_empty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No operations yet"
+                android:textColor="#999999" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

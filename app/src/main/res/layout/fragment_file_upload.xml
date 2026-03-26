@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="File Upload" android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="File input simulation" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Single File" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/file_input_single" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="file-input-single" android:text="Choose File"
+            style="@style/Widget.Material3.Button.OutlinedButton" />
+        <TextView android:id="@+id/file_single_name" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="file-single-name" android:text="No file selected" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Multiple Files" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/file_input_multiple" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="file-input-multiple" android:text="Choose Files"
+            style="@style/Widget.Material3.Button.OutlinedButton" />
+        <TextView android:id="@+id/file_multiple_list" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="file-multiple-list" android:text="No files selected" android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Type Filtered (Images &amp; PDFs)" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/file_input_typed" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="file-input-typed" android:text="Choose Image/PDF"
+            style="@style/Widget.Material3.Button.OutlinedButton" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Drop Zone" android:textSize="16sp" android:textStyle="bold"
+            android:layout_marginTop="16dp" android:layout_marginBottom="8dp" />
+        <TextView android:id="@+id/file_drop_zone" android:layout_width="match_parent" android:layout_height="100dp"
+            android:contentDescription="file-drop-zone" android:text="Drag files here" android:gravity="center"
+            android:background="@android:color/darker_gray" />
+        <TextView android:id="@+id/file_drop_list" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="file-drop-list" android:text="No files dropped" android:layout_marginTop="8dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/file_drop_clear" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:contentDescription="file-drop-clear" android:text="Clear"
+            style="@style/Widget.Material3.Button.OutlinedButton" android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</ScrollView>
