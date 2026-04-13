@@ -26,22 +26,31 @@
             <LinearLayout android:id="@+id/otp_digits_container_1" android:layout_width="match_parent" android:layout_height="wrap_content"
                 android:orientation="horizontal" android:layout_marginBottom="8dp" />
 
-            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
                 <com.google.android.material.button.MaterialButton
-                    android:id="@+id/otp_add_digit_autocomplete" android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:contentDescription="otp-add-digit-autocomplete" android:text="+" android:minWidth="48dp"
-                    style="@style/Widget.Material3.Button.OutlinedButton" />
+                    android:id="@+id/otp_remove_digit_autocomplete" android:layout_width="56dp" android:layout_height="56dp"
+                    android:contentDescription="otp-remove-digit-autocomplete" android:text="\u2212"
+                    android:textSize="24sp" android:insetTop="0dp" android:insetBottom="0dp"
+                    android:padding="0dp" android:minWidth="0dp"
+                    style="?attr/materialButtonOutlinedStyle" />
+                <TextView android:id="@+id/otp_digit_count_autocomplete" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:contentDescription="otp-digit-count-autocomplete" android:text="6 digits"
+                    android:gravity="center" android:textSize="16sp" android:textStyle="bold" />
                 <com.google.android.material.button.MaterialButton
-                    android:id="@+id/otp_remove_digit_autocomplete" android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:contentDescription="otp-remove-digit-autocomplete" android:text="\u2212" android:minWidth="48dp"
-                    style="@style/Widget.Material3.Button.OutlinedButton" />
-                <TextView android:id="@+id/otp_digit_count_autocomplete" android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:contentDescription="otp-digit-count-autocomplete" android:text="6 digits" android:gravity="center_vertical"
-                    android:layout_marginStart="8dp" />
+                    android:id="@+id/otp_add_digit_autocomplete" android:layout_width="56dp" android:layout_height="56dp"
+                    android:contentDescription="otp-add-digit-autocomplete" android:text="+"
+                    android:textSize="24sp" android:insetTop="0dp" android:insetBottom="0dp"
+                    android:padding="0dp" android:minWidth="0dp"
+                    style="?attr/materialButtonOutlinedStyle" />
             </LinearLayout>
 
             <TextView android:id="@+id/otp_complete_message" android:layout_width="match_parent" android:layout_height="wrap_content"
                 android:contentDescription="otp-complete-message" android:visibility="gone" android:layout_marginTop="8dp" android:padding="8dp" />
+
+            <TextView android:id="@+id/otp_timer_autocomplete" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="otp-timer-autocomplete" android:text="Code refreshes in 30s" android:textSize="12sp"
+                android:textColor="#999999" android:layout_marginTop="8dp" />
         </LinearLayout>
 
         <View android:layout_width="match_parent" android:layout_height="1dp" android:background="?android:attr/listDivider"
@@ -59,26 +68,36 @@
             <LinearLayout android:id="@+id/otp_digits_container_2" android:layout_width="match_parent" android:layout_height="wrap_content"
                 android:orientation="horizontal" android:layout_marginBottom="8dp" />
 
-            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
                 <com.google.android.material.button.MaterialButton
-                    android:id="@+id/otp_add_digit_basic" android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:contentDescription="otp-add-digit-basic" android:text="+" android:minWidth="48dp"
-                    style="@style/Widget.Material3.Button.OutlinedButton" />
+                    android:id="@+id/otp_remove_digit_basic" android:layout_width="56dp" android:layout_height="56dp"
+                    android:contentDescription="otp-remove-digit-basic" android:text="\u2212"
+                    android:textSize="24sp" android:insetTop="0dp" android:insetBottom="0dp"
+                    android:padding="0dp" android:minWidth="0dp"
+                    style="?attr/materialButtonOutlinedStyle" />
+                <TextView android:id="@+id/otp_digit_count_basic" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:contentDescription="otp-digit-count-basic" android:text="4 digits"
+                    android:gravity="center" android:textSize="16sp" android:textStyle="bold" />
                 <com.google.android.material.button.MaterialButton
-                    android:id="@+id/otp_remove_digit_basic" android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:contentDescription="otp-remove-digit-basic" android:text="\u2212" android:minWidth="48dp"
-                    style="@style/Widget.Material3.Button.OutlinedButton" />
-                <TextView android:id="@+id/otp_digit_count_basic" android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:contentDescription="otp-digit-count-basic" android:text="4 digits" android:gravity="center_vertical"
-                    android:layout_marginStart="8dp" />
+                    android:id="@+id/otp_add_digit_basic" android:layout_width="56dp" android:layout_height="56dp"
+                    android:contentDescription="otp-add-digit-basic" android:text="+"
+                    android:textSize="24sp" android:insetTop="0dp" android:insetBottom="0dp"
+                    android:padding="0dp" android:minWidth="0dp"
+                    style="?attr/materialButtonOutlinedStyle" />
             </LinearLayout>
 
             <com.google.android.material.button.MaterialButton
-                android:id="@+id/otp_submit_basic" android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:text="Submit Code" android:layout_marginTop="8dp" />
+                android:id="@+id/otp_submit_basic" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:contentDescription="otp-submit-basic" android:text="Submit Code" android:textSize="16sp"
+                android:layout_marginTop="12dp" />
 
             <TextView android:id="@+id/otp_complete_message_basic" android:layout_width="match_parent" android:layout_height="wrap_content"
                 android:contentDescription="otp-complete-message-basic" android:visibility="gone" android:layout_marginTop="8dp" android:padding="8dp" />
+
+            <TextView android:id="@+id/otp_timer_basic" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="otp-timer-basic" android:text="Code refreshes in 30s" android:textSize="12sp"
+                android:textColor="#999999" android:layout_marginTop="8dp" />
         </LinearLayout>
 
     </LinearLayout>

@@ -41,6 +41,7 @@ class OtpInputFragment : Fragment() {
         buildDigitInputs(1)
         buildDigitInputs(2)
 
+        updateTimerDisplay()
         timerRunnable = object : Runnable {
             override fun run() {
                 timeLeft--
@@ -48,7 +49,10 @@ class OtpInputFragment : Fragment() {
                     generateCode(1)
                     generateCode(2)
                     timeLeft = 30
+                    binding.otpCompleteMessage.visibility = View.GONE
+                    binding.otpCompleteMessageBasic.visibility = View.GONE
                 }
+                updateTimerDisplay()
                 handler.postDelayed(this, 1000)
             }
         }
@@ -157,6 +161,12 @@ class OtpInputFragment : Fragment() {
         return (0 until container.childCount).mapNotNull {
             (container.getChildAt(it) as? EditText)?.text?.toString()
         }.joinToString("")
+    }
+
+    private fun updateTimerDisplay() {
+        val text = "Code refreshes in ${timeLeft}s"
+        binding.otpTimerAutocomplete.text = text
+        binding.otpTimerBasic.text = text
     }
 
     private fun Int.dp(): Int = (this * resources.displayMetrics.density).toInt()

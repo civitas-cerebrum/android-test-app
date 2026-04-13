@@ -1,6 +1,7 @@
 package com.civitas.testapp.screens.edgecases
 
 import android.os.Bundle
+import android.util.Patterns
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -64,14 +65,23 @@ class MultistepFormFragment : Fragment() {
             }
             2 -> {
                 val email = binding.multistepEmail.text?.toString() ?: ""
+                val phone = binding.multistepPhone.text?.toString() ?: ""
                 if (email.isBlank()) {
                     binding.multistepEmailError.text = "Email is required"
                     binding.multistepEmailError.visibility = View.VISIBLE
                     valid = false
-                } else if (!email.contains("@")) {
-                    binding.multistepEmailError.text = "Enter a valid email"
+                } else if (!Patterns.EMAIL_ADDRESS.matcher(email).matches()) {
+                    binding.multistepEmailError.text = "Enter a valid email address"
                     binding.multistepEmailError.visibility = View.VISIBLE
                     valid = false
+                }
+                if (phone.isNotBlank()) {
+                    val digits = phone.filter { it.isDigit() }
+                    if (digits.length != 10) {
+                        binding.multistepPhoneError.text = "Phone number must be 10 digits"
+                        binding.multistepPhoneError.visibility = View.VISIBLE
+                        valid = false
+                    }
                 }
             }
             3 -> {
@@ -91,6 +101,7 @@ class MultistepFormFragment : Fragment() {
         binding.multistepFirstNameError.visibility = View.GONE
         binding.multistepLastNameError.visibility = View.GONE
         binding.multistepEmailError.visibility = View.GONE
+        binding.multistepPhoneError.visibility = View.GONE
         binding.multistepMessageError.visibility = View.GONE
     }
 

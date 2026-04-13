@@ -40,6 +40,19 @@
             android:contentDescription="product-carousel-indicator" android:text="1 / 6" android:gravity="center"
             android:textSize="12sp" android:layout_marginBottom="16dp" />
 
+        <!-- Cart status -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp"
+            android:padding="8dp" android:background="@android:color/darker_gray">
+            <TextView android:id="@+id/product_cart_status" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:contentDescription="product-cart-status"
+                android:text="Cart: 0 items — $0.00" android:textSize="14sp" android:textStyle="bold" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/product_cart_clear" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:contentDescription="product-cart-clear" android:text="Clear Cart"
+                style="?attr/materialButtonOutlinedStyle" android:textSize="12sp" />
+        </LinearLayout>
+
         <!-- Product grid -->
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
             android:text="All Products" android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="8dp" />

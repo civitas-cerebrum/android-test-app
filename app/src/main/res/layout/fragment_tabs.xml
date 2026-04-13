@@ -31,7 +31,7 @@
 
         <TextView android:id="@+id/tab_panel_3" android:layout_width="match_parent" android:layout_height="wrap_content"
             android:contentDescription="tab-panel-3" android:padding="16dp" android:visibility="gone"
-            android:text="Code\n\n// Click a tab\nawait page.click('[data-testid=\"tab-2\"]')" />
+            android:text="Code\n\n// Click a tab\nawait page.click(&apos;[data-testid=&quot;tab-2&quot;]&apos;)" />
 
         <TextView android:id="@+id/tab_panel_4" android:layout_width="match_parent" android:layout_height="wrap_content"
             android:contentDescription="tab-panel-4" android:padding="16dp" android:visibility="gone"
