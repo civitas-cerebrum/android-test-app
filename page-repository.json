@@ -77,7 +77,7 @@
         { "elementName": "yesRadio", "selector": { "accessibilityId": "radio-yes" } },
         { "elementName": "impressiveRadio", "selector": { "accessibilityId": "radio-impressive" } },
         { "elementName": "noRadio", "selector": { "accessibilityId": "radio-no" } },
-        { "elementName": "radioResult", "selector": { "accessibilityId": "radio-result" } }
+        { "elementName": "radioMessage", "selector": { "accessibilityId": "radio-message" } }
       ]
     },
     {
