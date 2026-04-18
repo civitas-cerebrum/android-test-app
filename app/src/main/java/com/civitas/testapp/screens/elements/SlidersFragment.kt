@@ -20,6 +20,11 @@ class SlidersFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
+        // UiAutomator2 doesn't always pick up `android:enabled="false"` on
+        // SeekBar from XML — set it explicitly so the accessibility node's
+        // `enabled` attribute reflects the disabled state.
+        binding.sliderDisabled.isEnabled = false
+
         binding.sliderBasic.setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
             override fun onProgressChanged(seekBar: SeekBar?, progress: Int, fromUser: Boolean) {
                 binding.sliderBasicValue.text = "$progress"
